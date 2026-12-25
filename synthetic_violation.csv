@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-T03,2026-01-03T00:00:00Z,voltage,150,60,open

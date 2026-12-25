@@ -1,0 +1,5 @@
+$ monitor.py input/synthetic_empty.csv output/T02a_output.csv
+NO DATA: input has no records
+records=0 NORMAL=0 ALERT=0 REJECTED=0
+$ monitor.py input/synthetic_missing.csv output/T02b_output.csv
+records=1 NORMAL=0 ALERT=0 REJECTED=1

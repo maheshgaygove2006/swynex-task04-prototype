@@ -1,0 +1,2 @@
+$ monitor.py input/practice-data.csv output/T01_output.csv
+records=24 NORMAL=11 ALERT=13 REJECTED=0

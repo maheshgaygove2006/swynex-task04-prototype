@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,records=24; 0 rejected; ALERT when value > threshold,records=24; NORMAL=11; ALERT=13; REJECTED=0,PASS,evidence/T01.log; output/T01_output.csv
+T02,Missing or empty input,"Empty file: NO DATA; blank value: REJECTED (missing: value), not replaced","Empty: records=0, NO DATA; blank: REJECTED (missing: value)",PASS,evidence/T02.log; output/T02a_output.csv; output/T02b_output.csv
+T03,Constraint violation,value=150 REJECTED (value outside 0-100); no LED decision,REJECTED (value outside 0-100); LED blank,PASS,evidence/T03.log; output/T03_output.csv

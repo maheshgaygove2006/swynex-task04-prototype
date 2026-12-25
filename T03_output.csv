@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status,virtual_pin,result,led,reason
+SYN-T03,2026-01-03T00:00:00Z,voltage,150,60,open,GPIO34,REJECTED,,value outside 0-100

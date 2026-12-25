@@ -1,0 +1,2 @@
+$ monitor.py input/synthetic_violation.csv output/T03_output.csv
+records=1 NORMAL=0 ALERT=0 REJECTED=1
